@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Simples</title>
+    <style>
+        /* Estilos básicos para deixar o site bonitinho */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitulo {
+            color: #7f8c8d;
+            font-size: 1.2em;
+        }
+
+        .conteudo {
+            padding: 20px 0;
+        }
+
+        .cartao {
+            background-color: #f9f9f9;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .cartao h2 {
+            color: #3498db;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .cartao p {
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        li::marker {
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+
+        .destaque {
+            background-color: #e8f4fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .destaque p {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px dashed #ccc;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Site Simples</h1>
+            <p class="subtitulo">Um site básico feito com HTML e um pouquinho de CSS</p>
+        </header>
+
+        <div class="conteudo">
+            <!-- Seção de boas-vindas -->
+            <div class="cartao">
+                <h2>👋 Bem-vindo!</h2>
+                <p>Este é um site super simples, criado apenas para demonstrar uma estrutura básica de HTML com alguns estilos inline.</p>
+                <p>Perfeito para quem está começando no desenvolvimento web!</p>
+            </div>
+
+            <!-- Lista de características -->
+            <h2 style="margin-bottom: 15px; color: #2c3e50;">📋 Características deste site:</h2>
+            <ul>
+                <li>HTML5 puro (sem frameworks)</li>
+                <li>CSS básico para estilização</li>
+                <li>Design responsivo (se adapta a telas pequenas)</li>
+                <li>Leve e rápido de carregar</li>
+                <li>Fácil de modificar e entender</li>
+            </ul>
+
+            <!-- Linha divisória -->
+            <hr>
+
+            <!-- Seção de dicas -->
+            <div style="background-color: #f9f9f9; padding: 20px; border-radius: 8px;">
+                <h2 style="color: #2c3e50; margin-bottom: 15px;">💡 Dicas para começar:</h2>
+                <p>Você pode editar este arquivo no Bloco de Notas, VS Code ou qualquer editor de texto. Basta salvar com a extensão <code>.html</code> e abrir no navegador.</p>
+                
+                <div style="background-color: #fff; padding: 15px; border-radius: 5px; margin-top: 15px; font-family: monospace; border: 1px solid #ddd;">
+                    &lt;!-- Exemplo de código HTML --&gt;<br>
+                    &lt;h1&gt;Meu título&lt;/h1&gt;<br>
+                    &lt;p&gt;Meu parágrafo&lt;/p&gt;
+                </div>
+            </div>
+
+            <!-- Destaque interativo -->
+            <div class="destaque">
+                <p>Gostou deste site simples?</p>
+                <button onclick="alert('Obrigado por visitar! 😊')">Clique aqui</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2024 - Site Simples | Criado com ❤️ para você</p>
+            <p style="margin-top: 10px;">📧 contato@exemplo.com | 📞 (11) 99999-9999</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript simples (opcional, só para exemplo) -->
+    <script>
+        // Pequeno script para mostrar uma mensagem no console
+        console.log("Bem-vindo ao site simples!");
+    </script>
+</body>
+</html>
